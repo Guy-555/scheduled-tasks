@@ -14,7 +14,7 @@ on:
     # ║                                                                ║
     # ║  Use https://time.is/UTC to find your local time in UTC       ║
     # ╚═══════════════════════════════════════════════════════════════╝
-    - cron: '0 2 * * *' # 02:00 UTC = 09:00 AM Thailand time (UTC+7)
+    - cron: "0 2 * * *"
 
   # This adds a "Run workflow" button so you can test manually
   workflow_dispatch:
@@ -41,8 +41,6 @@ jobs:
         env:
           # Your secrets are available as environment variables
           # Add more secrets in Settings > Secrets > Actions
-          API_KEY: ${{ secrets.API_KEY }}
-          auth_token: ${{ secrets.AUTH_TOKEN }}
-          CHAT_ID: ${{ secrets.CHAT_ID }}
-          LOCATION: ${{ secrets.LOCATION }}
+          MY_EMAIL: ${{ secrets.MY_EMAIL }}
+          MY_PASSWORD: ${{ secrets.MY_PASSWORD }}
         run: python main.py
