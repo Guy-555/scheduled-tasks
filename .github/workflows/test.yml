@@ -23,8 +23,10 @@ jobs:
 
       - name: Check secrets are configured
         env:
-          MY_EMAIL: ${{ secrets.MY_EMAIL }}
-          MY_PASSWORD: ${{ secrets.MY_PASSWORD }}
+          API_KEY: ${{ secrets.API_KEY }}
+          auth_token: ${{ secrets.AUTH_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+          LOCATION: ${{ secrets.LOCATION }}
         run: |
           if [ -z "$MY_EMAIL" ]; then
             echo "MY_EMAIL secret is not set!"
