@@ -41,6 +41,8 @@ jobs:
         env:
           # Your secrets are available as environment variables
           # Add more secrets in Settings > Secrets > Actions
-          MY_EMAIL: ${{ secrets.MY_EMAIL }}
-          MY_PASSWORD: ${{ secrets.MY_PASSWORD }}
+          API_KEY: ${{ secrets.API_KEY }}
+          auth_token: ${{ secrets.AUTH_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+          LOCATION: ${{ secrets.LOCATION }}
         run: python main.py
