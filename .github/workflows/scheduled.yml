@@ -45,6 +45,4 @@ jobs:
           auth_token: ${{ secrets.AUTH_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
           LOCATION: ${{ secrets.LOCATION }}
-          MY_EMAIL: ${{ secrets.MY_EMAIL }}
-          MY_PASSWORD: ${{ secrets.MY_PASSWORD }}
         run: python main.py
